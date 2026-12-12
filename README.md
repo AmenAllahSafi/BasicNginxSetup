@@ -1,6 +1,6 @@
 # Nginx Setup On Ubuntu **26.10**  & Rocky 10.3
 
-<img src="/home/op/projects/BasicNginxSetup/assets/RockyLogo.png" title="" alt="" width="122" /><img src="/home/op/projects/BasicNginxSetup/assets/UbuntuLogo.png" title="" alt="" width="103" /><img src="/home/op/projects/BasicNginxSetup/assets/NginxLogo.png" title="" alt="" width="113" />
+<img src="BasicNginxSetup/assets/RockyLogo.png" title="RockyLinux" alt="" width="122" /><img src="BasicNginxSetup/assets/UbuntuLogo.png" title="Ubuntu" alt="" width="103" /><img src="BasicNginxSetup/assets/NginxLogo.png" title="Nginx" alt="" width="113" />
 
 ## Objectives
 
